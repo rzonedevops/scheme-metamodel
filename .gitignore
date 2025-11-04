@@ -1,0 +1,40 @@
+# Scheme compiled files
+*.so
+*.o
+*.a
+*.dylib
+*.dll
+
+# Scheme-specific
+*.fasl
+*.fas
+*.lib
+*.x86f
+*.sls~
+*.scm~
+
+# Editor files
+*~
+*.swp
+*.swo
+.DS_Store
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.log
+
+# Test outputs
+test-output/
+coverage/
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
